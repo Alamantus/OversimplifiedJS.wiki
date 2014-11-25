@@ -12,3 +12,5 @@ The camera object is what controls the size of the HTML5 canvas and what moves t
 
 The camera has one function attached to it:    
 * `camera.Follow(object)`: Takes an object and assigns its name to the `camera.following` property. It is recommended that you always use this function for switching camera focus, especially when using `PremadeObjects` (`Prefabs`) because new objects created from this namespace are given the name of the PremadeObject plus that instance's id rather than just the name of the prefab.
+
+The camera can be easily edited all at once using the `Settings.SetCamera()` function. See the [[Settings]] page for usage information.
