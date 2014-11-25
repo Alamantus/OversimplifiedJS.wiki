@@ -16,4 +16,5 @@
     * [[Animation]]    
   * [[Functions]]
   * [[Modules]]
+  * [[Quirks]] (a.k.a. Things to keep in mind)
   * [[Planned Features]]
