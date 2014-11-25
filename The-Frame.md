@@ -17,8 +17,7 @@ Next, it runs through the `Draw()` functions, each instance drawing over the pre
 1. Clears the canvas for the current frame's drawing    
 2. Draw's the current Room's background image (if there is one)    
 3. Runs the current Room's `DrawBelow()`    
-4. Runs each object's `DrawBelow()` function, draws the object, and then the object's `DrawAbove()` function in the Room's depth order (i.e. each object runs through its full `Draw()` sequence before moving to the next object in the depth order)    
-  * If objects have the same depth, they are drawn in the order they were created, oldest to newest, with newest on top.    
+4. Runs each object's `DrawBelow()` function, draws the object, and then the object's `DrawAbove()` function in the Room's depth order (i.e. each object runs through its full `Draw()` sequence before moving to the next object in the depth order). If objects have the same depth, they are drawn in the order they were created, oldest to newest, with newest on top.    
 5. Runs the current Room's `DrawAbove()`
 
 Finally, the Frame clears out all of the [[mouse]] and [[Control]] down/up flags and then repeats.
