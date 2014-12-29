@@ -1,0 +1,1 @@
+OversimplifiedJS has the ability to accept "modules", which are separate pre-written `.js` files that can be included in your code using the `AddScript()` function. Modules can be found online as people make them or you can make your own. As an alternative to adding functionality, you can also separate your code into modules to make your code tidier or easier to manage.
